@@ -33,6 +33,7 @@ Se acumula la mora cobrada.
 ## Herramientas utilizadas
 - C#
 - Visual Studio 2026
+- ![Prueba del programa](prueba%20maria.png)
 - Windows Forms
 - .NET 10.0
 - GitHub
